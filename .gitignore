@@ -1,0 +1,23 @@
+# Build outputs
+*.o
+*.so
+/build/
+/psd_web
+/yandex_ocr
+/grab_crop
+
+# Proprietary / vehicle data (never commit)
+*.bin
+*.dbc
+*.odx
+*.frf
+*.log
+*.png
+!docs/images/*.png
+!docs/images/*.jpg
+
+# OS / editor junk
+.DS_Store
+._*
+__pycache__/
+*.pyc
